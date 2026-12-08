@@ -37,7 +37,34 @@ function formatearFecha($fecha) {
     return $date->format('d-m-Y');
 }
 
+// Función rápida para convertir un tiempo en texto a segundos flotantes
+function tiempoASegundos($tiempoStr) {
+    if (empty($tiempoStr) || $tiempoStr === '---') return 0;
+    $partes = explode(':', trim($tiempoStr));
+    if (count($partes) === 3) {
+        return ((int)$partes[0] * 3600) + ((int)$partes[1] * 60) + (float)$partes[2];
+    } elseif (count($partes) === 2) {
+        return ((int)$partes[0] * 60) + (float)$partes[1];
+    } else {
+        return (float)$tiempoStr;
+    }
+}
 
+// Funcion para convertir 64.335 a 01:04.335
+function formatearVueltaIdeal($segundosTotales) {
+    if (!is_numeric($segundosTotales) || $segundosTotales <= 0) {
+        return '---';
+    }
+
+    // 1. Obtenemos los minutos enteros
+    $minutos = floor($segundosTotales / 60);
+
+    // 2. Obtenemos los segundos restantes con sus decimales
+    $segundos = $segundosTotales - ($minutos * 60);
+
+    // 3. Formateamos con ceros a la izquierda (MM:SS.mmm)
+    return sprintf('%02d:%06.3f', $minutos, $segundos);
+}
 
 
 function displayPageHeader($pageTitle, $bodyClass = '') {

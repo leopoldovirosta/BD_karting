@@ -21,6 +21,14 @@ $mejor_sector1_formateada = Resultado::formatearTiempo($resultado->getValue("sec
 $mejor_sector2_formateada = Resultado::formatearTiempo($resultado->getValue("sector2_mv"));
 $mejor_sector3_formateada = Resultado::formatearTiempo($resultado->getValue("sector3_mv"));
 
+// Sumamos convirtiendo cada sector a segundos
+$total_segundos = tiempoASegundos($mejor_sector1_formateada)
+                + tiempoASegundos($mejor_sector2_formateada)
+                + tiempoASegundos($mejor_sector3_formateada);
+
+// Devolvemos el formato bonito para mostrarlo en la vista
+$vuelta_ideal_segundos = ($total_segundos > 0) ? Resultado::formatearTiempo(number_format($total_segundos, 3, '.', '')) : '---';
+$vuelta_ideal = formatearVueltaIdeal($vuelta_ideal_segundos);
 
 $v_media_carrera = Resultado::calcularVelocidadMediaCarrera(
     $resultado->getValue("longitud"),
@@ -117,6 +125,11 @@ displayPageHeader("Detalles de la carrera");
             <span class="material-symbols-outlined">timer</span>
             <label>Mejor sector 3</label>
             <div class="value"><?php echo $mejor_sector3_formateada ?></div>
+        </div>
+        <div class="data-item">
+            <span class="material-symbols-outlined">timer</span>
+            <label>Vuelta ideal</label>
+            <div class="value"><?php echo $vuelta_ideal ?></div>
         </div>
         <div class="data-item">
             <span class="material-symbols-outlined">conversion_path</span> 
