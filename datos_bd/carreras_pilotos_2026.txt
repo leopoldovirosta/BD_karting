@@ -461,6 +461,57 @@ insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_
 insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,135,1,66,29,'00:01:05.523','00:00:20.894','00:00:23.372','00:00:21.229',5,389,16);
 insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,comentario_posicion,irregularidad) values(20,161,1,204,30,'00:01:06.622','00:00:21.014','00:00:23.560','00:00:21.853',7,393,135,'DSQ','No pesar');
 
+-- DD2
+
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,65,6,455,1,'00:01:02.640','00:00:19.798','00:00:22.185','00:00:20.487',13,392,60);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,24,6,411,2,'00:01:03.786','00:00:20.156','00:00:22.814','00:00:20.804',13,394,60);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_motor,subcategoria) values(20,25,6,812,3,'00:01:04.706','00:00:20.364','00:00:23.074','00:00:21.054',13,60,'Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,subcategoria) values(20,36,6,405,4,'00:01:04.665','00:00:20.514','00:00:23.005','00:00:21.062',13,392,60,'Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,130,6,7,5,'00:01:06.062','00:00:20.841','00:00:23.734','00:00:21.417',13,392,60);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,26,6,401,6,'00:01:02.775','00:00:19.811','00:00:22.340','00:00:20.443',9,392,60);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,76,6,406,7,'00:01:05.103','00:00:20.531','00:00:23.256','00:00:21.293',7,397,60);
+
+-- KZ
+
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,171,7,555,1,'00:01:00.229','00:00:18.761','00:00:21.769','00:00:19.601',13,393,138);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,12,7,501,2,'00:01:00.619','00:00:19.032','00:00:21.698','00:00:19.765',13,392,39);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,6,7,52,3,'00:01:00.729','00:00:18.900','00:00:21.808','00:00:19.744',13,392,29);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,comentario_posicion,irregularidad,sancion) values(20,8,7,96,4,'00:01:00.748','00:00:18.995','00:00:21.809','00:00:19.828',13,393,39,'Penalización','Adelantarse en la salida','2 puestos');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,7,7,49,5,'00:01:01.088','00:00:19.114','00:00:21.879','00:00:19.932',13,24,29);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,68,7,502,6,'00:01:01.264','00:00:19.143','00:00:21.997','00:00:19.865',13,406,138);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,comentario_posicion,irregularidad,sancion) values(20,147,7,507,7,'00:01:00.702','00:00:19.070','00:00:21.711','00:00:19.718',13,398,29,'Penalización','Adelantarse en la salida','2 puestos');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,subcategoria) values(20,149,7,25,8,'00:01:01.137','00:00:19.101','00:00:21.992','00:00:19.945',13,392,138,'Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,13,7,122,9,'00:01:01.233','00:00:19.149','00:00:22.032','00:00:19.946',13,393,138);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,11,7,599,10,'00:01:01.290','00:00:19.162','00:00:22.204','00:00:19.881',13,397,138);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,subcategoria) values(20,167,7,404,11,'00:01:00.970','00:00:18.966','00:00:22.061','00:00:19.831',13,406,138,'Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,166,7,103,12,'00:01:01.616','00:00:19.223','00:00:22.218','00:00:20.152',13,393,138);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,subcategoria) values(20,16,7,84,13,'00:01:02.195','00:00:19.585','00:00:22.296','00:00:20.269',13,393,139,'Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,comentario_posicion,irregularidad,sancion,subcategoria) values(20,148,7,78,14,'00:01:01.899','00:00:19.362','00:00:22.099','00:00:20.015',13,392,39,'Penalización','Adelantarse en la salida','2 puestos','Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,169,7,515,15,'00:01:02.892','00:00:19.640','00:00:22.723','00:00:20.411',13,406,28);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,subcategoria,id_rueda) values(20,1,7,533,16,'00:01:03.118','00:00:19.601','00:00:22.487','00:00:20.479',13,11,29,'Master',13);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,4,7,355,17,'00:01:05.170','00:00:20.375','00:00:23.407','00:00:21.142',12,393,138);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,170,7,522,18,'00:01:03.583','00:00:19.986','00:00:22.887','00:00:20.576',12,399,138);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor) values(20,165,7,9,19,'00:01:04.793','00:00:20.350','00:00:23.423','00:00:20.768',12,389,37);
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,subcategoria) values(20,19,7,696,20,'00:01:06.583','00:00:20.738','00:00:23.965','00:00:21.661',12,103,40,'Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,subcategoria) values(20,18,7,508,21,'00:01:06.848','00:00:21.225','00:00:23.889','00:00:21.664',12,392,141,'Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,subcategoria) values(20,168,7,510,22,'00:01:04.647','00:00:20.067','00:00:23.524','00:00:20.867',10,393,28,'Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,subcategoria) values(20,20,7,511,23,'00:01:02.797','00:00:19.568','00:00:22.482','00:00:20.456',9,397,138,'Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,comentario_posicion) values(20,10,7,424,24,'00:01:01.623','00:00:19.363','00:00:22.120','00:00:20.137',3,404,29,'DNF');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,comentario_posicion) values(20,3,7,526,25,'00:01:06.680','00:00:22.722','00:00:23.194','00:00:20.764',1,392,39,'DNF');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,mejor_vuelta,sector1_mv,sector2_mv,sector3_mv,num_vueltas_completadas,id_chasis,id_motor,comentario_posicion,subcategoria) values(20,21,7,506,26,'00:01:12.626','00:00:24.543','00:00:25.643','00:00:22.440',1,405,140,'DNF','Master');
+insert into resultados (id_carrera,id_piloto,id_categoria,dorsal,posicion,id_chasis,id_motor,comentario_posicion,subcategoria) values(20,146,7,911,27,392,29,'DNS','Master');
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
